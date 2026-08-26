@@ -1,0 +1,4 @@
+{
+  "/auth/sign-in/page": "app/auth/sign-in/page.js",
+  "/admin/default/page": "app/admin/default/page.js"
+}

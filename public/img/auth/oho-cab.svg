@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="cabBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141f17"/>
+      <stop offset="50%" stop-color="#09100b"/>
+      <stop offset="100%" stop-color="#040705"/>
+    </linearGradient>
+    <linearGradient id="greenGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1AC96D"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="windowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <filter id="neonShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Ground reflection -->
+  <ellipse cx="300" cy="340" rx="240" ry="20" fill="#1AC96D" opacity="0.15" filter="url(#neonShadow)"/>
+  <ellipse cx="300" cy="340" rx="220" ry="14" fill="#000000" opacity="0.8"/>
+
+  <!-- Car Roof & Main Shell -->
+  <path d="M 80 270 
+           C 70 270 60 250 75 220 
+           C 95 180 145 140 215 95 
+           C 275 55 405 55 475 95 
+           C 535 130 565 180 575 220 
+           C 585 250 575 270 555 270 
+           L 525 270 
+           C 515 270 500 250 475 250 
+           C 450 250 435 270 425 270 
+           L 215 270 
+           C 205 270 190 250 165 250 
+           C 140 250 125 270 115 270 Z" 
+        fill="url(#cabBody)" stroke="#1AC96D" stroke-width="5"/>
+
+  <!-- Window Frame -->
+  <path d="M 215 105 C 270 70 400 70 455 105 C 475 135 490 170 495 185 L 190 185 C 195 160 205 130 215 105 Z" 
+        fill="url(#windowGrad)" stroke="#09100b" stroke-width="8"/>
+
+  <!-- Pillar -->
+  <line x1="330" y1="75" x2="330" y2="185" stroke="#09100b" stroke-width="10"/>
+
+  <!-- Passengers matching user reference image -->
+  <!-- Driver Silhouette (Left) -->
+  <circle cx="260" cy="145" r="26" fill="#09100b"/>
+  <!-- Passenger Green Circle (Right) -->
+  <circle cx="400" cy="145" r="26" fill="#1AC96D"/>
+
+  <!-- Cab Top Badge Sign -->
+  <rect x="290" y="45" width="70" height="22" rx="6" fill="#1AC96D" stroke="#09100b" stroke-width="3"/>
+  <text x="325" y="60" font-family="sans-serif" font-weight="900" font-size="11" fill="#000000" text-anchor="middle" letter-spacing="1">OHO</text>
+
+  <!-- Headlight Accent (Right Front) -->
+  <path d="M 560 210 Q 575 210 570 230 L 545 230 Z" fill="#1AC96D" filter="url(#neonShadow)"/>
+
+  <!-- Taillight Accent (Left Rear) -->
+  <path d="M 65 210 Q 50 210 55 230 L 80 230 Z" fill="#1AC96D"/>
+
+  <!-- Side Trim Line -->
+  <path d="M 85 225 L 555 225" stroke="#1AC96D" stroke-width="3" opacity="0.6"/>
+
+  <!-- Rear Wheel -->
+  <g transform="translate(170, 270)">
+    <circle cx="0" cy="0" r="52" fill="#09100b" stroke="#1AC96D" stroke-width="5"/>
+    <circle cx="0" cy="0" r="26" fill="#FFFFFF"/>
+    <circle cx="0" cy="0" r="12" fill="#09100b"/>
+  </g>
+
+  <!-- Front Wheel (Highlighted Vibrant Green as in user image) -->
+  <g transform="translate(450, 270)">
+    <circle cx="0" cy="0" r="54" fill="#1AC96D" filter="url(#neonShadow)"/>
+    <circle cx="0" cy="0" r="32" fill="#FFFFFF"/>
+    <circle cx="0" cy="0" r="16" fill="#1AC96D"/>
+    <circle cx="0" cy="0" r="7" fill="#FFFFFF"/>
+  </g>
+</svg>
